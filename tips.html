@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <title>نصائح طبية - الشفاء الطبي</title>
+    <style>
+        body {
+            background-color: #F4F7F6;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            text-align: center;
+            margin: 0;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        /* صندوق النصائح المحدث */
+        .tips-container {
+            width: 75%;
+            margin: 30px auto;
+            display: flex;
+            align-items: center;
+            gap: 30px;
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.06);
+        }
+
+        .box {
+            text-align: right;
+            flex: 1;
+            border-right: 6px solid #28a745;
+            padding-right: 20px;
+        }
+
+        .box h3 {
+            color: #004A99;
+            font-weight: 600;
+        }
+
+        .box ul {
+            list-style-type: none;
+            padding: 0;
+        }
+
+        .box ul li {
+            padding: 10px 0;
+            border-bottom: 1px solid #eee;
+            position: relative;
+            padding-right: 20px;
+        }
+
+        .box ul li:before {
+            content: '✓';
+            position: absolute;
+            right: 0;
+            color: #28a745;
+            font-weight: bold;
+        }
+
+        .tip-img {
+            border-radius: 12px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            border: 4px solid white;
+        }
+
+        /* أزرار التنقل */
+        .nav-buttons {
+            margin: 30px 0;
+        }
+
+        .btn {
+            padding: 12px 30px;
+            margin: 8px;
+            border-radius: 25px;
+            text-decoration: none;
+            display: inline-block;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            color: white;
+            border: none;
+            font-size: 0.95em;
+        }
+
+        .prev {
+            background-color: #dc3545;
+            box-shadow: 0 4px #a71d2a;
+        }
+
+        .prev:hover {
+            background-color: #c82333;
+            transform: translateY(-2px);
+        }
+
+        .next {
+            background-color: #28a745;
+            box-shadow: 0 4px #1e7e34;
+        }
+
+        .next:hover {
+            background-color: #218838;
+            transform: translateY(-2px);
+        }
+
+        .home {
+            background-color: #007bff;
+            box-shadow: 0 4px #0056b3;
+        }
+
+        .home:hover {
+            background-color: #0069d9;
+            transform: translateY(-2px);
+        }
+    </style>
+</head>
+
+<body>
+    <h1 style="color: #004A99; margin-top: 30px;">ركن التثقيف الصحي والوقائي</h1>
+
+    <div class="tips-container">
+        <div class="box">
+            <h3>إرشادات هامة لحياة صحية:</h3>
+            <ul>
+                <li>شرب كميات كافية من الماء (لا تقل عن 8 أكواب يومياً).</li>
+                <li>ممارسة النشاط البدني المعتدل لمدة 30 دقيقة على الأقل يومياً.</li>
+                <li>تناول غذاء متوازن غني بالخضروات والفواكه وتجنب السكريات.</li>
+                <li>الحصول على قسط كافٍ من النوم (7-8 ساعات للبالغين).</li>
+                <li>إجراء الفحوصات الطبية الدورية للوقاية والكشف المبكر.</li>
+            </ul>
+        </div>
+        <img src="3.webp" width="350" class="tip-img" alt="نمط حياة صحي">
+    </div>
+
+    <hr width="80%" style="border-top: 1px solid #ddd;">
+
+    <div class="nav-buttons">
+        <a href="schedule.html" class="btn prev">→ السابق (المواعيد)</a>
+        <a href="index.html" class="btn home">الرئيسية</a>
+        <a href="about.html" class="btn next">التالي (من نحن) ←</a>
+    </div>
+</body>
+
+</html>

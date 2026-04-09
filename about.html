@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <title>من نحن - الشفاء الطبي</title>
+    <style>
+        body {
+            background-color: #F4F7F6;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            text-align: center;
+            margin: 0;
+            color: #333;
+            line-height: 1.8;
+        }
+
+        /* صندوق النص الفخم */
+        .about-box {
+            width: 75%;
+            margin: 30px auto;
+            background: white;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.06);
+            text-align: right;
+            position: relative;
+        }
+
+        .about-box:after {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 0;
+            height: 100%;
+            width: 6px;
+            background: #004A99;
+            border-radius: 6px 0 0 6px;
+        }
+
+        .about-box h2 {
+            color: #004A99;
+            font-weight: 600;
+            margin-top: 0;
+        }
+
+        .about-box p {
+            font-size: 1.1em;
+            color: #555;
+        }
+
+        /* أزرار التنقل */
+        .nav-buttons {
+            margin: 30px 0;
+        }
+
+        .btn {
+            padding: 12px 30px;
+            margin: 8px;
+            border-radius: 25px;
+            text-decoration: none;
+            display: inline-block;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            color: white;
+            border: none;
+            font-size: 0.95em;
+        }
+
+        .prev {
+            background-color: #dc3545;
+            box-shadow: 0 4px #a71d2a;
+        }
+
+        .prev:hover {
+            background-color: #c82333;
+            transform: translateY(-2px);
+        }
+
+        .next {
+            background-color: #28a745;
+            box-shadow: 0 4px #1e7e34;
+        }
+
+        .next:hover {
+            background-color: #218838;
+            transform: translateY(-2px);
+        }
+
+        .home {
+            background-color: #007bff;
+            box-shadow: 0 4px #0056b3;
+        }
+
+        .home:hover {
+            background-color: #0069d9;
+            transform: translateY(-2px);
+        }
+    </style>
+</head>
+
+<body>
+    <h1 style="color: #004A99; margin-top: 30px;">تعرّف على مجمع الشفاء الطبي</h1>
+
+    <div class="about-box">
+        <h2>رؤيتنا ورسالتنا</h2>
+        <p>تأسس مجمع الشفاء الطبي ليكون الرائد في تقديم الرعاية الصحية المتميزة والشاملة، حيث نلتزم بأعلى معايير الجودة
+            العالمية في التشخيص والعلاج.</p>
+        <h2>تاريخنا وقيمنا</h2>
+        <p>على مدار أكثر من عقد من الزمان، قمنا ببناء سمعة قوية قائمة على الثقة، والرحمة بالمرضى، والابتكار المستمر في
+            الخدمات الطبية، تحت إشراف طاقم طبي وإداري مؤهل تأهيلاً عالياً.</p>
+    </div>
+
+    <hr width="80%" style="border-top: 1px solid #ddd;">
+
+    <div class="nav-buttons">
+        <a href="tips.html" class="btn prev">→ السابق (النصائح)</a>
+        <a href="index.html" class="btn home">الرئيسية</a>
+        <a href="contact.html" class="btn next">التالي (اتصل بنا) ←</a>
+    </div>
+</body>
+
+</html>

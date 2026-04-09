@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <title>جدول المواعيد - الشفاء الطبي</title>
+    <style>
+        body {
+            background-color: #F4F7F6;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            text-align: center;
+            margin: 0;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        /* جداول احترافية ومبسطة */
+        .table-container {
+            width: 85%;
+            margin: 30px auto;
+            background: white;
+            padding: 20px;
+            border-radius: 12px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.06);
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+
+        th,
+        td {
+            border: 1px solid #E0E0E0;
+            padding: 18px;
+            text-align: center;
+        }
+
+        th {
+            background: #004A99;
+            color: white;
+            font-weight: 600;
+            font-size: 1.05em;
+        }
+
+        tr:nth-child(even) {
+            background-color: #F9F9F9;
+        }
+
+        tr:hover {
+            background-color: #E6F7FF;
+        }
+
+        /* تأثير عند تمرير الفأرة */
+
+        /* أزرار التنقل */
+        .nav-buttons {
+            margin: 30px 0;
+        }
+
+        .btn {
+            padding: 12px 30px;
+            margin: 8px;
+            border-radius: 25px;
+            text-decoration: none;
+            display: inline-block;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            color: white;
+            border: none;
+            font-size: 0.95em;
+        }
+
+        .prev {
+            background-color: #dc3545;
+            box-shadow: 0 4px #a71d2a;
+        }
+
+        .prev:hover {
+            background-color: #c82333;
+            transform: translateY(-2px);
+        }
+
+        .next {
+            background-color: #28a745;
+            box-shadow: 0 4px #1e7e34;
+        }
+
+        .next:hover {
+            background-color: #218838;
+            transform: translateY(-2px);
+        }
+
+        .home {
+            background-color: #007bff;
+            box-shadow: 0 4px #0056b3;
+        }
+
+        .home:hover {
+            background-color: #0069d9;
+            transform: translateY(-2px);
+        }
+    </style>
+</head>
+
+<body>
+    <h1 style="color: #004A99; margin-top: 30px;">جدول مواعيد العيادات الخارجية</h1>
+
+    <div class="table-container">
+        <table>
+            <thead>
+                <tr>
+                    <th>الطبيب</th>
+                    <th>التخصص</th>
+                    <th>أيام العمل</th>
+                    <th>الفترة الزمنية</th>
+                    <th>الحالة</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>د. أحمد علي</td>
+                    <td>الأسنان</td>
+                    <td>الأحد - الثلاثاء</td>
+                    <td>8 ص - 2 م</td>
+                    <td style="color: green;">متاح</td>
+                </tr>
+                <tr>
+                    <td>د. سارة محمد</td>
+                    <td>الأطفال</td>
+                    <td>السبت - الأربعاء</td>
+                    <td>4 م - 9 م</td>
+                    <td style="color: green;">متاح</td>
+                </tr>
+                <tr>
+                    <td>د. خالد حسن</td>
+                    <td>العظام</td>
+                    <td>الاثنين - الخميس</td>
+                    <td>10 ص - 4 م</td>
+                    <td style="color: green;">متاح</td>
+                </tr>
+                <tr>
+                    <td>د. ليلى محمود</td>
+                    <td>الباطنة</td>
+                    <td>الأحد - الخميس</td>
+                    <td>8 ص - 2 م</td>
+                    <td style="color: green;">متاح</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+    <hr width="80%" style="border-top: 1px solid #ddd;">
+
+    <div class="nav-buttons">
+        <a href="departments.html" class="btn prev">→ السابق (الأقسام)</a>
+        <a href="index.html" class="btn home">الرئيسية</a>
+        <a href="tips.html" class="btn next">التالي (النصائح) ←</a>
+    </div>
+</body>
+
+</html>

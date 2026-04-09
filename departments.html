@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <title>أقسام المجمع - الشفاء الطبي</title>
+    <style>
+        body {
+            background-color: #F4F7F6;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            text-align: center;
+            margin: 0;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        /* بطاقات الأقسام المحدثة */
+        .dept-container {
+            width: 85%;
+            margin: 30px auto;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        .dept-card {
+            background: white;
+            border-radius: 10px;
+            width: 220px;
+            padding: 25px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+            transition: all 0.3s ease;
+            border-top: 5px solid #007bff;
+        }
+
+        .dept-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+            border-top-color: #28a745;
+        }
+
+        .dept-card h3 {
+            color: #004A99;
+            margin-top: 0;
+            font-weight: 600;
+        }
+
+        .dept-card p {
+            color: #666;
+            font-size: 0.9em;
+        }
+
+        .dept-img {
+            border-radius: 12px;
+            margin: 30px 0;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+            border: 4px solid white;
+        }
+
+        /* أزرار التنقل */
+        .nav-buttons {
+            margin: 30px 0;
+        }
+
+        .btn {
+            padding: 12px 30px;
+            margin: 8px;
+            border-radius: 25px;
+            text-decoration: none;
+            display: inline-block;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            color: white;
+            border: none;
+            font-size: 0.95em;
+        }
+
+        .prev {
+            background-color: #dc3545;
+            box-shadow: 0 4px #a71d2a;
+        }
+
+        .prev:hover {
+            background-color: #c82333;
+            transform: translateY(-2px);
+        }
+
+        .next {
+            background-color: #28a745;
+            box-shadow: 0 4px #1e7e34;
+        }
+
+        .next:hover {
+            background-color: #218838;
+            transform: translateY(-2px);
+        }
+
+        .home {
+            background-color: #007bff;
+            box-shadow: 0 4px #0056b3;
+        }
+
+        .home:hover {
+            background-color: #0069d9;
+            transform: translateY(-2px);
+        }
+    </style>
+</head>
+
+<body>
+    <h1 style="color: #004A99; margin-top: 30px;">أقسامنا الطبية التخصصية</h1>
+
+    <div class="dept-container">
+        <div class="dept-card">
+            <h3>قسم الأسنان</h3>
+            <p>عيادات متكاملة لتجميل وزراعة الأسنان بأحدث الأجهزة.</p>
+        </div>
+        <div class="dept-card">
+            <h3>قسم الأطفال</h3>
+            <p>رعاية طبية شاملة لنمو وصحة أطفالكم من الولادة.</p>
+        </div>
+        <div class="dept-card">
+            <h3>قسم الباطنة</h3>
+            <p>تشخيص دقيق ومتابعة للأمراض المزمنة بأعلى كفاءة.</p>
+        </div>
+        <div class="dept-card">
+            <h3>قسم العظام</h3>
+            <p>علاج كسور وإصابات ملاعب وجراحات العمود الفقري.</p>
+        </div>
+    </div>
+
+    <img src="2.webp" width="450" class="dept-img" alt="غرفة عمليات مجهزة">
+    <hr width="80%" style="border-top: 1px solid #ddd;">
+
+    <div class="nav-buttons">
+        <a href="index.html" class="btn prev">→ السابق (الرئيسية)</a>
+        <a href="index.html" class="btn home">الرئيسية</a>
+        <a href="schedule.html" class="btn next">التالي (المواعيد) ←</a>
+    </div>
+</body>
+
+</html>

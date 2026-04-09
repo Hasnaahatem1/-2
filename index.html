@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مجمع الشفاء الطبي - الرئيسية</title>
+    <style>
+        /* التنسيق العام والاحترافي للمجمع الطبي */
+        body {
+            background-color: #F4F7F6;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            color: #333;
+            text-align: center;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: #004A99;
+            color: white;
+            padding: 25px 0;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        h1 {
+            margin: 0;
+            font-size: 2.2em;
+            font-weight: 600;
+        }
+
+        /* شريط القائمة الرئيسي */
+        .nav-bar {
+            background-color: white;
+            padding: 15px 0;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+        }
+
+        .nav-bar a {
+            color: #004A99;
+            margin: 0 18px;
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s ease;
+        }
+
+        .nav-bar a:hover {
+            color: #28a745;
+            border-bottom: 2px solid #28a745;
+        }
+
+        /* شريط الإعلانات المحدث */
+        .marquee-tag {
+            background-color: #E6F7FF;
+            color: #007BFF;
+            padding: 12px;
+            font-weight: 600;
+            border-top: 1px solid #B3E5FC;
+            border-bottom: 1px solid #B3E5FC;
+        }
+
+        /* المحتوى الرئيسي والصور */
+        .content-area {
+            padding: 40px;
+            background-color: white;
+            width: 80%;
+            margin: 20px auto;
+            border-radius: 12px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+        }
+
+        .main-img {
+            border: 6px solid white;
+            border-radius: 15px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+            transition: transform 0.3s ease;
+        }
+
+        .main-img:hover {
+            transform: scale(1.02);
+        }
+
+        /* أزرار التنقل الاحترافية في الأسفل */
+        .nav-buttons {
+            margin: 30px 0;
+        }
+
+        .btn {
+            padding: 12px 30px;
+            margin: 8px;
+            border-radius: 25px;
+            text-decoration: none;
+            display: inline-block;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            font-size: 0.95em;
+            border: none;
+            cursor: pointer;
+        }
+
+        .next {
+            background-color: #28a745;
+            color: white;
+            box-shadow: 0 4px #1e7e34;
+        }
+
+        .next:hover {
+            background-color: #218838;
+            transform: translateY(-2px);
+        }
+
+        .next:active {
+            transform: translateY(2px);
+            box-shadow: 0 1px #1e7e34;
+        }
+
+        .home {
+            background-color: #6c757d;
+            color: white;
+            box-shadow: 0 4px #545b62;
+        }
+
+        .home:hover {
+            background-color: #5a6268;
+            transform: translateY(-2px);
+        }
+
+        .home:active {
+            transform: translateY(2px);
+            box-shadow: 0 1px #545b62;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>مجمع الشفاء الطبي التخصصي</h1>
+    </header>
+    <div class="nav-bar">
+        <a href="index.html">الرئيسية</a> <a href="departments.html">الأقسام</a> <a href="schedule.html">المواعيد</a>
+        <a href="tips.html">نصائح طبية</a> <a href="about.html">من نحن</a> <a href="contact.html">تواصل معنا</a>
+    </div>
+    <marquee class="marquee-tag" scrollamount="6">نحن هنا لرعايتكم.. تم افتتاح قسم الطوارئ الجديد متاح 24 ساعة يومياً..
+        حجز المواعيد متاح الآن عبر الموقع.</marquee>
+    <div class="content-area">
+        <h2>مرحباً بكم في واحة الصحة والعافية</h2>
+        <p>نقدم لكم أفضل خدمات الرعاية الصحية بأحدث التقنيات العالمية، وتحت إشراف نخبة من كبار الأطباء والاستشاريين في
+            كافة التخصصات.</p>
+        <img src="1.webp" width="600" class="main-img" alt="مبنى مجمع الشفاء الطبي">
+    </div>
+    <hr width="80%" style="border-top: 1px solid #ddd;">
+    <div class="nav-buttons">
+        <a href="index.html" class="btn home">الرئيسية</a>
+        <a href="departments.html" class="btn next">الصفحة التالية (الأقسام) ←</a>
+    </div>
+</body>
+
+</html>
